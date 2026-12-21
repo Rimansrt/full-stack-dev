@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Week 2 - Advance PHP</title>
+</head>
+<body>
+	<h1>Week 2 - Advance PHP</h1>
+	<p>Full Stack Web Development - Week 2 Tutorial</p>
+	<?php
+		$catagories = ["laptop","Phones","Accesories","Audio"];
+		// echo implode(", ", $catagories);
+		foreach ($catagories as $catagory) {
+			echo $catagory . "<br>";
+		}
+
+		$product =[
+			"name" => "Wireless mouse",
+			"price" => 850,
+			"stock" => 12
+		];
+
+		echo $product["name"];
+
+		foreach ($product as $productkey => $productvalue) {
+			echo "{$productkey} : {$productvalue} <br>";
+		}
+
+		$products = [
+					    ["id"=>101, "name"=>"Wireless Mouse", "category"=>"Accessories", "price"=>850, "stock"=>12],
+					    ["id"=>102, "name"=>"USB-C Cable", "category"=>"Accessories", "price"=>350, "stock"=>25]
+					];
+
+					foreach($products as $productskey => $productsvalue){
+						foreach ($productsvalue as $key => $value) {
+							echo "{$key} : {$value} <br>";
+						}
+					}
+
+		// $filterProducts = array_filter($products, fn($value) => $value["price"] > 500);
+		// print_r($filterProducts); 
+
+		// $mappedproduct = array_map(fn($value) => $value["name"] , $products);
+		// print_r($mappedproduct);
+
+		// $reduceproduct = array_reduce($products, fn($sum, $value)=>$sum + ($value["price"] * $value["stock"]),0);
+
+		// echo "$reduceproduct";
+
+		$reduceproducts = array_reduce($products, fn($sum , $value) => $sum + ($value["stock"] > 0 ),0);
+
+		echo "$reduceproducts";
+
+	?>
+</body>
+</html>
