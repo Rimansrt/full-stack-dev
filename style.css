@@ -1,0 +1,126 @@
+*{
+	margin: 0px;
+	padding: 0px;
+}
+
+nav{
+	display: flex;
+	justify-content: space-between;
+	background-color: gray;
+	color: white;
+	padding: 10px;
+}
+a{
+	text-decoration: none;
+	font-size: 25px;
+	color: white;
+	font-family: serif;
+}
+.navigation{
+	display: flex;
+	gap: 30px;
+	align-items: center;
+	margin-right: 40px;
+
+}
+.logo{
+	display: flex;
+	align-items: center;
+	margin-left: 40px;
+
+}
+.map{
+	padding: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+article {
+    background-color: lightsteelblue;
+    padding: 20px;
+    flex: 1;
+}
+.logo img{
+	width: 150px;
+}
+header{
+	margin: 20px;
+}
+figure{
+	width: full;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+body{
+	background-color: lightgoldenrodyellow;
+}
+article{
+	margin: 20px;
+	font-size: 20px;
+	padding: 10px;
+}
+.video{
+	display: flex;
+	justify-content: space-evenly;
+	gap: 10px;
+	align-items: center;
+	width: full;
+	background-color: gray;
+}
+
+.lesson {
+    
+    padding: 25px;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.lesson h2 {
+     text-align: center;
+    font-size: 28px;
+}
+
+.lesson h3 {
+    border-bottom: 2px solid ;
+    padding-bottom: 8px;
+}
+
+.lesson p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.lesson ul,
+.lesson ol {
+    background-color: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+}
+
+.lesson li {
+    color: #333;
+    margin: 10px 0;
+}
+
+.lesson a {
+    color: #1565c0;
+    text-decoration: none;
+}
+
+.lesson a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+.lesson hr {
+    border: 1px solid #ccc;
+}
+

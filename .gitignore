@@ -1,2 +1,3 @@
-config.js
-.env
+config.php
+uploads/*
+!uploads/.gitkeep
